@@ -70,6 +70,27 @@ Cy         64.2
 Wrote report.txt
 ```
 
+CIS 5 Final Project
+First: Alonso 
+Last: Martinez
+Alonso's exam scores for the semester
+Student: Alonso Martinez
+Exam 1:3
+Exam 2:8
+Exam 3:79
+Exam 4:2
+Exam 5:80
+   Grade   Count
+     A:        0
+     B:        1
+     C:        1
+     D:        0
+     F:        3
+
+This program uses a name from student input, an array of 5 which = student's exam scores, two functions printSudent and countGrades, use references to update grade count, use pointer to check if array is pointing to nothing. struct used to group name and exam, setw creates table 
+
+
+
 Example write-up:
 
 ```
@@ -80,7 +101,7 @@ This program reads three names and scores, prints a table that lines up, and wri
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** https://drive.google.com/file/d/1kEqJibOdJdF6THWIGFsxOszLoprgcdWw/view?usp=sharing
 
 ## Submission
 
